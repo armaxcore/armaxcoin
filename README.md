@@ -6,7 +6,7 @@ Armaxcoin is an open-source, Layer-1 Proof-of-Work (PoW) cryptocurrency engineer
 
 ## Core Network & Consensus Parameters
 
-| Parameter | Testnet (`ARMX-TESTNET-1`) | Mainnet (`ARMX-MAINNET-1` — Locked Provisional Staging) |
+| Parameter | Testnet (`ARMX-TESTNET-1`) | Mainnet (`ARMX-MAINNET-1`) |
 |---|---|---|
 | **Launch Status** | **Private Testnet** | **Active Mainnet** |
 | **Target Block Time** | 120 seconds (2 minutes) | 120 seconds (2 minutes) |
